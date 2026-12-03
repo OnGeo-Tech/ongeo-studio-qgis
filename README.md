@@ -1,20 +1,30 @@
-# OnGeo US Parcel Explorer
+## Find US Property Boundaries in QGIS
 
-OnGeo US Parcel Explorer lets you find U.S. parcels and addresses directly in QGIS,
-add selected parcel boundaries to the map, and display nationwide parcel
-boundaries.
+Search U.S. land parcels by address or Assessor's
+Parcel Number (APN) directly in QGIS.
 
-## Getting started
+[![Install QGIS Plugin](https://img.shields.io/badge/QGIS-Install%20Plugin-589632)](https://plugins.qgis.org/plugins/ongeo_us_parcel_search/)
 
-The plugin supports QGIS 3.22 and newer, including QGIS 4. An OnGeo account and
-an internet connection are required. Install the plugin from its ZIP package
-using the QGIS Plugin Manager, then sign in from the OnGeo toolbar.
+### Quick Start
 
-Enter an address or parcel identifier to search. Select a result to add it to
-the map. The parcel layer control displays parcel boundaries across the U.S.
-Select the information icon for parcel details and a link to the full property
-report. Sign out from the account control when you have finished.
+1. Open QGIS.
+2. Go to Plugins > Manage and Install Plugins.
+3. Search for "OnGeo US Parcel Explorer".
+4. Install the plugin.
+5. Sign in with a free OnGeo account.
+6. Search for a U.S. property by address or APN.
 
-## License
+### Use Cases
 
-GPL-3.0-or-later. See `LICENSE`.
+- Property boundary mapping
+- Real estate analysis
+- Land research
+- Parcel identification
+- GIS data preparation
+
+Developed by the OnGeo team.
+
+Parcel boundaries are informational and should not
+replace a professional land survey.
+
+[Official QGIS Plugin](https://plugins.qgis.org/plugins/ongeo_us_parcel_search/)
