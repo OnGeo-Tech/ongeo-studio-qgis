@@ -39,7 +39,7 @@ PLUGIN_DIR = os.path.dirname(__file__)
 ICON_PATH = os.path.join(PLUGIN_DIR, "icons", "plugin_icon.svg")
 LOGO_PATH = os.path.join(PLUGIN_DIR, "icons", "logo.svg")
 PLUGIN_NAME = "OnGeo US Parcel Explorer"
-ONGEO_HOME_URL = "https://ongeo.us/"
+ONGEO_HOME_URL = "https://ongeo.com/"
 UTM_SOURCE = "qgis"
 UTM_MEDIUM = "app"
 INFO_PANEL_DIALOG_MIN_WIDTH = 520
@@ -48,7 +48,7 @@ INFO_PANEL_MAX_CONTENT_HEIGHT = 480
 INFO_PANEL_FALLBACK_HTML = """
 <h3>OnGeo US Parcel Explorer</h3>
 <p>Explore land parcels across the United States directly in QGIS.</p>
-<p><a href="https://ongeo.us/">Visit OnGeo</a> to learn more.</p>
+<p><a href="https://ongeo.com/">Visit OnGeo</a> to learn more.</p>
 """
 _INFO_PANEL_ALLOWED_TAGS = frozenset({
     "a", "b", "blockquote", "br", "div", "em", "h1", "h2", "h3", "h4", "h5",
@@ -377,7 +377,7 @@ def _tool_info_url():
 
 def _subscription_required_url():
     """Return the fixed subscription page URL for the QGIS plugin."""
-    return _url_with_utm("https://ongeo.us", "subscription_required")
+    return _url_with_utm("https://ongeo.com", "subscription_required")
 
 
 def _open_url_and_close(dialog, url):
