@@ -154,7 +154,7 @@ class _LoopbackCallbackHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def _send_silent_success(self):
-        success_url = "https://ongeo.us/#msg=Login%20completed.%20Return%20to%20QGIS."
+        success_url = "https://ongeo.com/#msg=Login%20completed.%20Return%20to%20QGIS."
         body = (
             "<!doctype html>"
             '<html><head>'
